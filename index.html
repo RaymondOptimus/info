@@ -1,258 +1,105 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>MS Word Student Trainer – Portfolio</title>
-    <meta name="description" content="Student trainer profile for Microsoft Word – skills, why learn from me, pros & cons, education, and contact." />
-
-    <!-- Single‑file styles: modern, clean, print-friendly, and dark‑mode aware -->
-    <style>
-        :root{
-            --bg: #0b0f14;
-            --panel: #111823;
-            --text: #eaf2ff;
-            --muted: #a8b3c7;
-            --brand: #4da3ff;
-            --brand-2: #7cf5ff;
-            --ok: #28d07a;
-            --warn: #ffc857;
-            --bad: #ef476f;
-            --radius: 18px;
-            --shadow: 0 10px 30px rgba(0,0,0,.35);
-        }
-        @media (prefers-color-scheme: light){
-            :root{ --bg:#f6f8fb; --panel:#ffffff; --text:#0d1b2a; --muted:#4e5d78; --brand:#2563eb; --brand-2:#06b6d4; }
-        }
-        *{ box-sizing:border-box; }
-        html,body{ height:100%; }
-        body{
-            margin:0; font: 16px/1.6 system-ui, -apple-system, Segoe UI, Roboto, Ubuntu, Helvetica, Arial, "Apple Color Emoji","Segoe UI Emoji";
-            background: radial-gradient(1200px 600px at 10% -20%, rgba(77,163,255,.15), transparent 60%),
-            radial-gradient(1200px 600px at 110% 0%, rgba(124,245,255,.12), transparent 60%),
-            var(--bg);
-            color:var(--text);
-        }
-        .container{ max-width:1000px; margin:0 auto; padding:24px; }
-
-        /* Header */
-        header{
-            display:grid; gap:14px; grid-template-columns: 1fr; align-items:center;
-            background: linear-gradient(180deg, rgba(77,163,255,.12), rgba(124,245,255,.08));
-            border: 1px solid rgba(255,255,255,.08);
-            padding: 28px; border-radius: var(--radius);
-            box-shadow: var(--shadow);
-        }
-        header .top{ display:flex; gap:16px; align-items:center; justify-content:space-between; flex-wrap:wrap; }
-        .name{ font-size: clamp(22px, 3vw, 34px); font-weight:800; letter-spacing:.3px; }
-        .role{ color:var(--muted); font-weight:600; }
-        .cta{ display:flex; gap:10px; flex-wrap:wrap; }
-        .btn{
-            appearance:none; border:0; padding:10px 14px; border-radius:12px; cursor:pointer; font-weight:700;
-            background: linear-gradient(135deg, var(--brand), var(--brand-2)); color:white; box-shadow: var(--shadow);
-            transition: transform .08s ease, box-shadow .2s ease, filter .2s ease; text-decoration:none; display:inline-flex; align-items:center; gap:8px;
-        }
-        .btn:hover{ transform: translateY(-1px); filter: brightness(1.05); }
-        .btn.secondary{ background:transparent; color:var(--text); border:1px solid rgba(255,255,255,.18); }
-
-        /* Layout */
-        .grid{ display:grid; gap:18px; grid-template-columns: 1fr; margin-top:20px; }
-        @media (min-width: 860px){ .grid{ grid-template-columns: 1.1fr .9fr; } }
-
-        .card{ background:var(--panel); border: 1px solid rgba(255,255,255,.08); padding:18px; border-radius:var(--radius); box-shadow: var(--shadow); }
-        .card h2{ margin:0 0 10px; font-size: clamp(18px, 2.4vw, 24px);}
-        .muted{ color:var(--muted); }
-
-        /* List styles */
-        ul.clean{ list-style:none; padding:0; margin:0; display:grid; gap:10px; }
-        ul.clean li{ padding:10px 12px; background: rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); border-radius:12px; }
-
-        /* Skills table with star ratings */
-        .skills{ width:100%; border-collapse:separate; border-spacing:0 10px; }
-        .skills th, .skills td{ text-align:left; padding:10px 12px; }
-        .skills thead th{ color:var(--muted); font-weight:700; }
-        .skills tbody tr{ background: rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.08); }
-        .skills tbody tr td:first-child{ border-radius:12px 0 0 12px; }
-        .skills tbody tr td:last-child{ border-radius:0 12px 12px 0; }
-
-        .stars{ --value:4; --max:5; --size:18px; position:relative; display:inline-block; font-size:var(--size); line-height:1; }
-        .stars::before{ content:"★★★★★"; letter-spacing:2px; background: linear-gradient(90deg, currentColor calc(var(--value)/var(--max)*100%), rgba(255,255,255,.16) 0);
-            -webkit-background-clip:text; background-clip:text; color:transparent; }
-        .level{ font-weight:700; margin-left:6px; color:var(--muted); }
-
-        .badges{ display:flex; gap:8px; flex-wrap:wrap; }
-        .badge{ padding:6px 10px; border-radius:999px; border:1px solid rgba(255,255,255,.16); background:rgba(255,255,255,.05); font-size:13px; }
-
-        /* Pros/Cons */
-        .proscons{ display:grid; gap:14px; grid-template-columns:1fr; }
-        @media (min-width:720px){ .proscons{ grid-template-columns:1fr 1fr; } }
-        .proscons .pro{ border-left:4px solid var(--ok); }
-        .proscons .con{ border-left:4px solid var(--warn); }
-
-        /* Footer */
-        footer{ margin:24px 0 10px; color:var(--muted); text-align:center; font-size:14px; }
-
-        /* Print */
-        @media print{
-            body{ background:white; color:#000; }
-            header, .card{ box-shadow:none; border:1px solid #e5e7eb; }
-            .btn{ display:none; }
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer, coding and AI lessons with Salimonu Daniel</title>
+<meta name="description" content="Beginner lessons for children and adults in computer basics, coding, game programming, cyber security, AI and Microsoft Word.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f9fc;--card:#fff;--ink:#0f1b2d;--soft:#526078;--blue:#185abd;--link:#185abd;--line:#e1e7f0;--mark:#dbe8ff;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0e131b;--card:#171e29;--ink:#eaf0f9;--soft:#a5b2c6;--link:#8ab8ff;--line:#2a3444;--mark:#223a63}}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.65 Inter,system-ui,sans-serif;font-size:17px}
+nav{position:sticky;top:0;z-index:2;background:var(--card);border-bottom:1px solid var(--line);padding:14px max(16px,calc(50% - 500px));display:flex;gap:24px;flex-wrap:wrap;justify-content:flex-end;font-size:15px}
+nav b{margin-right:auto}nav a{color:var(--soft);text-decoration:none}nav a:hover{color:var(--link)}
+.hero{background:linear-gradient(135deg,#0b2f6b,#185abd);color:#fff;padding:64px max(20px,calc(50% - 500px));display:grid;gap:40px;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));align-items:center}
+h1{font-size:clamp(36px,5vw,54px);line-height:1.08;letter-spacing:-.02em;margin:0 0 18px}
+.hero p{color:#dce8ff}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:13px 24px;font:600 16px Inter,system-ui,sans-serif;cursor:pointer;text-decoration:none;margin-top:10px}
+.hero .btn{background:#fff;color:#0b2f6b}
+.demo{background:var(--card);color:var(--ink);border-radius:12px;overflow:hidden;box-shadow:0 24px 60px #0006}
+.bar{display:flex;gap:8px;padding:12px;border-bottom:1px solid var(--line)}
+.bar button{font:500 14px Inter,system-ui,sans-serif;background:none;color:inherit;border:1px solid var(--line);border-radius:6px;padding:6px 14px;cursor:pointer}
+.bar button[aria-pressed=true]{background:var(--mark);border-color:var(--link)}
+#sample{padding:28px;min-height:230px}
+#sample h3{font-size:24px;color:var(--link);margin:0 0 12px}
+.page{max-width:1040px;margin:0 auto;padding:16px 20px 64px}
+h2{font-size:30px;letter-spacing:-.01em;margin:56px 0 16px;scroll-margin-top:72px}
+h3{font-size:18px;margin:20px 0 0}a{color:var(--link)}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:12px}
+table{width:100%;border-collapse:collapse}td,th{padding:15px 18px;text-align:left;border-bottom:1px solid var(--line)}tr:last-child td{border:0}th{background:var(--mark)}
+details,form{background:var(--card);border:1px solid var(--line);border-radius:10px}
+details{padding:14px 18px;margin-bottom:10px}summary{cursor:pointer;font-weight:600}
+form{padding:24px;max-width:520px}label{display:block;margin-bottom:14px;font-weight:500}
+input,select{display:block;width:100%;font:inherit;padding:11px;margin-top:4px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:inherit}
+:focus-visible{outline:3px solid #f2a900;outline-offset:2px}
+footer{text-align:center;color:var(--soft);padding:24px;border-top:1px solid var(--line);font-size:14px}
+@media print{nav,.bar,form,.btn{display:none}.hero{background:none;color:#000}.hero p{color:#000}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<div class="container">
-    <header>
-        <div class="top">
-            <div>
-                <div class="name">Salimonu Daniel</div>
-                <div class="role">Microsoft Word Student Trainer • Beginner & Intermediate</div>
-            </div>
-            <div class="cta">
-                <a class="btn" href="https://wa.me/2349066585997" target="_blank" rel="noopener">Contact on WhatsApp</a>
-                <a class="btn secondary" href="mailto:olaoluwaraymonddaniel@gmail.com">olaoluwarayonddaniel@example.com</a>
-            </div>
-        </div>
-        <div class="badges">
-            <span class="badge">Flexible schedule</span>
-            <span class="badge">Hands‑on lessons</span>
-            <span class="badge">Parent updates</span>
-            <span class="badge">Affordable rates</span>
-        </div>
-    </header>
+<nav><b>Salimonu Daniel</b><a href="#learn">Lessons</a><a href="#about">About me</a><a href="#faq">Questions</a><a href="#book">Book a lesson</a></nav>
+<main>
+<header class="hero"><div>
+  <h1>Learn to use computers, then create with them</h1>
+  <p>I’m Salimonu Daniel. I teach children and other beginners computer skills, coding, game programming, cyber security, AI and Microsoft Word.</p>
+  <a class="btn" href="#book">Book a lesson</a>
+  </div>
+  <div class="demo">
+    <div class="bar" role="group" aria-label="Choose a course" style="flex-wrap:wrap"></div>
+    <div id="sample" aria-live="polite"></div>
+  </div>
+</header>
+<div class="page">
+  <h2 id="learn">What you can learn</h2>
+  <div class="tw"><table><tr><th>Course</th><th>Skills</th><th>You make</th></tr>
+    <tr><td>Computer basics</td><td>Using the keyboard and mouse, files, folders and the internet</td><td>A tidy set of folders and files</td></tr>
+    <tr><td>Coding</td><td>Instructions, variables, decisions and loops</td><td>A small quiz program</td></tr>
+    <tr><td>Game programming</td><td>Movement, controls, scoring and collisions</td><td>A simple 2D game</td></tr>
+    <tr><td>Cyber security foundations</td><td>Strong passwords, spotting scams and protecting your accounts</td><td>A personal safety checklist</td></tr>
+    <tr><td>Artificial intelligence</td><td>What AI is, asking clear questions and checking its answers</td><td>An AI-assisted project you have checked</td></tr>
+    <tr><td>Microsoft Word</td><td>Formatting, headings, tables and cover pages</td><td>A polished report</td></tr>
+  </table></div>
 
-    <section class="grid">
-        <article class="card">
-            <h2>Why Learn from Me</h2>
-            <p class="muted">I teach Microsoft Word with practical, step‑by‑step guidance designed for students. Lessons focus on real school tasks: assignments, reports, cover pages, tables, and clean formatting. I keep sessions simple, friendly, and results‑driven so learners quickly build confidence and independence.</p>
-            <ul class="clean">
-                <li>Clear explanations without jargon</li>
-                <li>Every lesson includes hands‑on exercises and a mini project</li>
-                <li>Adapted pace for each learner; no one is left behind</li>
-                <li>Parents receive brief progress updates after milestones</li>
-            </ul>
-        </article>
+  <h2 id="about">Why learn with me</h2>
+  <p>I explain without jargon, move at your pace and let you practise by making real things. Parents of young learners get a short progress update.</p>
+  <h3>Good to know</h3>
+  <p>These are beginner courses. I’m less available during exams.</p>
 
-        <aside class="card">
-            <h2>Education</h2>
-            <p><strong>Senior Secondary School 1 (SS1)</strong> – Bright Scholars Schools, Maraba Lokotiye<br/>
-                <span class="muted">2024 – Present</span></p>
-            <ul class="clean">
-                <li>Relevant Subjects: Computer Studies, English, Mathematics, Sciences</li>
-                <li>Notable: Prepared professional class project documents using MS Word (styles, headers/footers, tables)</li>
-            </ul>
-            <h2 style="margin-top:16px;">Languages</h2>
-            <ul class="clean">
-                <li>English – Fluent</li>
-            </ul>
-        </aside>
-    </section>
+  <h2 id="faq">Questions</h2>
+  <details><summary>Do I need computer experience?</summary><p>No. You can start with computer basics.</p></details>
+  <details><summary>How much does it cost?</summary><p>Rates are affordable. Send a message and we’ll agree one before you start.</p></details>
+  <details><summary>Can a parent join?</summary><p>Yes. For children, a parent or guardian should book and is welcome to sit in.</p></details>
 
-    <section class="card" style="margin-top:18px;">
-        <h2>Skills</h2>
-        <table class="skills" aria-label="Skills with proficiency levels">
-            <thead>
-            <tr>
-                <th>Skill</th>
-                <th>Proficiency</th>
-            </tr>
-            </thead>
-            <tbody>
-            <tr>
-                <td>Microsoft Word (Core)</td>
-                <td>
-                    <span class="stars" style="--value:4"></span>
-                    <span class="level">Experienced</span>
-                </td>
-            </tr>
-            <tr>
-                <td>Document Formatting & Page Layout</td>
-                <td>
-                    <span class="stars" style="--value:4"></span>
-                    <span class="level">Experienced</span>
-                </td>
-            </tr>
-            <tr>
-                <td>Teaching & Communication (Beginner‑friendly)</td>
-                <td>
-                    <span class="stars" style="--value:5"></span>
-                    <span class="level">Expert</span>
-                </td>
-            </tr>
-            <tr>
-                <td>Patience with Young Learners</td>
-                <td>
-                    <span class="stars" style="--value:5"></span>
-                    <span class="level">Expert</span>
-                </td>
-            </tr>
-            <tr>
-                <td>Time Management & Lesson Planning</td>
-                <td>
-                    <span class="stars" style="--value:4"></span>
-                    <span class="level">Experienced</span>
-                </td>
-            </tr>
-            <tr>
-                <td>Problem‑Solving (Formatting Issues)</td>
-                <td>
-                    <span class="stars" style="--value:5"></span>
-                    <span class="level">Expert</span>
-                </td>
-            </tr>
-            </tbody>
-        </table>
-    </section>
-
-    <section class="card" style="margin-top:18px;">
-        <h2>Pros & Cons (Transparency)</h2>
-        <div class="proscons">
-            <div class="card pro">
-                <ul class="clean">
-                    <li>Hands‑on, practical lessons with mini projects</li>
-                    <li>Patient, step‑by‑step guidance for beginners</li>
-                    <li>Flexible scheduling and affordable rates</li>
-                    <li>Progress summaries for parents/guardians</li>
-                </ul>
-            </div>
-            <div class="card con">
-                <ul class="clean">
-                    <li>Student trainer (SS1) – availability reduces during exams</li>
-                    <li>Focus is on beginner to intermediate Word (not advanced corporate automation)</li>
-                </ul>
-            </div>
-        </div>
-    </section>
-
-    <section class="card" style="margin-top:18px;">
-        <h2>Lesson Outline (What You’ll Learn)</h2>
-        <ul class="clean">
-            <li>Clean formatting: fonts, spacing, margins, and alignment</li>
-            <li>Headings, styles, headers/footers, and page numbers</li>
-            <li>Tables, images, SmartArt, and simple charts</li>
-            <li>Cover pages and assignment templates you can reuse</li>
-        </ul>
-    </section>
-
-    <section class="card" style="margin-top:18px;">
-        <h2>Contact & Booking</h2>
-        <p>Ready to start or have questions? Reach out below. I reply quickly during the holiday period.</p>
-        <div class="cta">
-            <a class="btn" href="https://wa.me/2349066585997" target="_blank" rel="noopener">WhatsApp Me</a>
-            <a class="btn secondary" href="mailto:olaoluwaraymonddaniel@gmail.com">Email: olaoluwaraymonddaniel@gmail.com</a>
-        </div>
-    </section>
-
-    <footer>
-        © <span id="y"></span> Salimonu Raymond Daniel. Student Trainer – Microsoft Word.
-    </footer>
+  <h2 id="book">Book a lesson</h2>
+  <form id="form">
+    <label>Your name (parents book for children)<input id="nm" required></label>
+    <label>Which course?
+      <select id="stage"><option>Computer basics</option><option>Coding</option><option>Game programming</option><option>Cyber security foundations</option><option>Artificial intelligence</option><option>Microsoft Word</option><option>I’m not sure</option></select></label>
+    <button class="btn">Send on WhatsApp</button>
+  </form>
+  <p>Or email <a href="mailto:olaoluwaraymonddaniel@gmail.com">olaoluwaraymonddaniel@gmail.com</a></p>
 </div>
-
+</main>
+<footer>© <span id="y"></span> Salimonu Raymond Daniel</footer>
 <script>
-    // Auto year
-    document.getElementById('y').textContent = new Date().getFullYear();
+const courses=[['Computers','Computer basics','Using the keyboard and mouse, files, folders and the internet','A tidy set of folders and files'],['Coding','Coding','Instructions, variables, decisions and loops','A small quiz program'],['Games','Game programming','Movement, controls, scoring and collisions','A simple 2D game'],['Security','Cyber security foundations','Strong passwords, spotting scams and protecting your accounts','A personal safety checklist'],['AI','Artificial intelligence','What AI is, asking clear questions and checking its answers','An AI-assisted project you have checked'],['Word','Microsoft Word','Formatting, headings, tables and cover pages','A polished report']];
+const bar=document.querySelector('.bar'),sample=document.getElementById('sample');
+function show(i){
+  const c=courses[i];
+  sample.innerHTML=`<h3>${c[1]}</h3><p>${c[2]}.</p><p><b>You make:</b> ${c[3].toLowerCase().replace('ai-','AI-').replace('2d','2D')}.</p>`;
+  [...bar.children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+}
+courses.forEach((c,i)=>{const b=document.createElement('button');b.type='button';b.textContent=c[0];b.onclick=()=>show(i);bar.append(b)});
+show(0);
+document.getElementById('form').onsubmit=e=>{
+  e.preventDefault();
+  const text=`Hello Daniel, my name is ${document.getElementById('nm').value}. I would like lessons in: ${document.getElementById('stage').value}.`;
+  window.open('https://wa.me/2349066585997?text='+encodeURIComponent(text),'_blank','noopener');
+};
+document.getElementById('y').textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
-
-
